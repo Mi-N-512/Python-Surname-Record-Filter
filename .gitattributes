@@ -1,4 +1,3 @@
-*.py linguist-language=Python
+*.py linguist-detectable=true linguist-language=Python
 *.csv linguist-detectable=false
 README.md linguist-documentation
-
